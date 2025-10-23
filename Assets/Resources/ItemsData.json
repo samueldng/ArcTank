@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "weapon_basic",
+      "name": "Basic Cannon",
+      "type": "Weapon",
+      "rarity": "common",
+      "power": 10,
+      "isCosmetic": false,
+      "buyPrice": 100,
+      "sellPrice": 25
+    },
+    {
+      "id": "weapon_fireblast",
+      "name": "Fire Blast",
+      "type": "Weapon",
+      "rarity": "epic",
+      "power": 25,
+      "isCosmetic": false,
+      "buyPrice": 500,
+      "sellPrice": 125
+    },
+    {
+      "id": "skin_neon",
+      "name": "Neon Skin",
+      "type": "Cosmetic",
+      "rarity": "legendary",
+      "power": 0,
+      "isCosmetic": true,
+      "buyPrice": 1000,
+      "sellPrice": 250
+    },
+    {
+      "id": "weapon_sniper",
+      "name": "Sniper Rifle",
+      "type": "Weapon",
+      "rarity": "rare",
+      "power": 15,
+      "isCosmetic": false,
+      "buyPrice": 250,
+      "sellPrice": 60
+    },
+    {
+      "id": "armor_reinforced",
+      "name": "Reinforced Armor",
+      "type": "Armor",
+      "rarity": "rare",
+      "power": 5,
+      "isCosmetic": false,
+      "buyPrice": 300,
+      "sellPrice": 75
+    }
+  ],
+  "currencies": {
+    "gold": 1200,
+    "gems": 40
+  }
+}
